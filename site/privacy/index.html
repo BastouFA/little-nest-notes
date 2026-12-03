@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Little Nest Notes</title>
-<meta name="description" content="What little data Little Nest Notes collects, how cookieless analytics, the contact form and affiliate links work, and your US and EU privacy rights.">
+<meta name="description" content="What little data Little Nest Notes collects, how cookieless analytics, the contact form and product links work, and your US and EU privacy rights.">
 <link rel="canonical" href="{{SITE_URL}}/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Little Nest Notes">
 <meta property="og:title" content="Privacy Policy | Little Nest Notes">
-<meta property="og:description" content="What little data Little Nest Notes collects, how cookieless analytics, the contact form and affiliate links work, and your US and EU privacy rights.">
+<meta property="og:description" content="What little data Little Nest Notes collects, how cookieless analytics, the contact form and product links work, and your US and EU privacy rights.">
 <meta property="og:url" content="{{SITE_URL}}/privacy/">
 <meta property="og:image" content="{{SITE_URL}}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
 <main id="main">
 <section class="wrap-narrow article">
   <h1>Privacy policy</h1>
-  <p class="meta">Last updated November 22, 2026</p>
+  <p class="meta">Last updated December 3, 2026</p>
   <p class="lede">Short version: Little Nest Notes is a set of static pages. There are no accounts, no ads, no comments and no tracking cookies, and I never sell your information.</p>
 
   <nav class="toc" aria-label="On this page">
@@ -50,7 +50,7 @@
       <li><a href="#who">Who is responsible</a></li>
       <li><a href="#collect">What is collected, and why</a></li>
       <li><a href="#cookies">Cookies and your browser's storage</a></li>
-      <li><a href="#affiliate">Affiliate links</a></li>
+      <li><a href="#affiliate"><!--if site-affiliate-->Affiliate links<!--else-->Links to shops<!--endif--></a></li>
       <li><a href="#sharing">Who else sees data</a></li>
       <li><a href="#rights">Your rights</a></li>
       <li><a href="#children">Children</a></li>
@@ -78,8 +78,8 @@
   <h2 id="cookies">Cookies and your browser's storage</h2>
   <p>Little Nest Notes sets <strong>no cookies</strong>. When you close the privacy notice, your choice is saved in your browser's local storage (key <code>lnn-privacy-choice</code>, plus <code>plausible_ignore</code> if you opt out of statistics). These stay on your device, are never sent to me, and you can clear them in your browser settings at any time.</p>
 
-  <h2 id="affiliate">Affiliate links</h2>
-  <p>Some links go to retailers through affiliate programs (for example Amazon Associates, Awin, Impact, CJ and Rakuten). When you click one, you leave this site, and the retailer or network may set its own cookie on <em>its</em> site so that a purchase can be credited to Little Nest Notes. That happens under their privacy policies, not this one. I only see summary reports (for example "one bottle washer sold"), never your name, address or payment details.</p>
+  <h2 id="affiliate"><!--if site-affiliate-->Affiliate links<!--else-->Links to shops<!--endif--></h2>
+  <p><!--if site-affiliate-->Some links go to retailers through affiliate programs ({{ACTIVE_PROGRAMS}}). When you click one, you leave this site, and the retailer or network may set its own cookie on <em>its</em> site so that a purchase can be credited to Little Nest Notes. That happens under their privacy policies, not this one. I only see summary reports (for example "one bottle washer sold"), never your name, address or payment details.<!--else-->The product links are ordinary links to retailers. No affiliate program is used on this site today, so no purchase is credited to Little Nest Notes and I get no sales reports. When you click a link you leave this site, and the retailer may set its own cookies on <em>its</em> site under its own privacy policy. If affiliate links are added later, this section will explain how they work.<!--endif--></p>
 
   <h2 id="sharing">Who else sees data</h2>
   <ul>
@@ -106,7 +106,7 @@
     <nav aria-label="Footer">
       <a href="../">Home</a><a href="../about/">About</a><a href="../disclosure/">Affiliate disclosure</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a><a href="../links/">Links</a>
     </nav>
-    <p>Little Nest Notes earns commissions from some links. Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
+    <p><!--if site-affiliate-->Little Nest Notes earns commissions from some links.<!--else-->Links on this site are ordinary links: Little Nest Notes earns nothing from them today.<!--endif--> Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
   </div>
 </footer>
 </body>

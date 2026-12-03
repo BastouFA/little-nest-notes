@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Affiliate Disclosure | Little Nest Notes</title>
-<meta name="description" content="How Little Nest Notes earns money from affiliate links, which programs it belongs to, and how recommendations are kept independent.">
+<meta name="description" content="<!--if site-affiliate-->How Little Nest Notes earns money from affiliate links, which programs it belongs to, and how recommendations are kept independent.<!--else-->Little Nest Notes uses ordinary product links and earns nothing from them today. What will change if it joins affiliate programs, and how picks stay independent.<!--endif-->">
 <link rel="canonical" href="{{SITE_URL}}/disclosure/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Little Nest Notes">
 <meta property="og:title" content="Affiliate Disclosure | Little Nest Notes">
-<meta property="og:description" content="How Little Nest Notes earns money from affiliate links, which programs it belongs to, and how recommendations are kept independent.">
+<meta property="og:description" content="<!--if site-affiliate-->How Little Nest Notes earns money from affiliate links, which programs it belongs to, and how recommendations are kept independent.<!--else-->Little Nest Notes uses ordinary product links and earns nothing from them today. What will change if it joins affiliate programs, and how picks stay independent.<!--endif-->">
 <meta property="og:url" content="{{SITE_URL}}/disclosure/">
 <meta property="og:image" content="{{SITE_URL}}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -41,19 +41,21 @@
 <main id="main">
 <section class="wrap-narrow article">
   <h1>Affiliate disclosure</h1>
-  <p class="lede">Short version: some links on this site are affiliate links. If you click one and buy or sign up, I may earn a commission. You never pay more because of it.</p>
+  <p class="lede">Short version: <!--if site-affiliate-->some links on this site are affiliate links. If you click one and buy or sign up, I may earn a commission. You never pay more because of it.<!--else-->the product links on this site are ordinary links today. This site is not earning anything from them. It plans to join affiliate programs later.<!--endif--></p>
   <h2>What that means in practice</h2>
   <ul>
-    <li>Pages with affiliate links say so at the top, before the first link.</li>
-    <li>Affiliate links are marked with <code>rel="sponsored"</code> for search engines.</li>
-    <li>Commission never decides a ranking. Guides include free options and products with no affiliate program when they are the better fit.</li>
+    <!--if site-affiliate--><li>Pages with affiliate links say so at the top, before the first link.</li>
+    <li>Affiliate links are labelled &ldquo;paid link&rdquo; or &ldquo;affiliate link&rdquo; and marked with <code>rel="sponsored"</code> for search engines. Links without a label pay nothing.</li>
+    <li>Commission never decides a ranking.<!--else--><li>No product link pays this site a commission right now.</li>
+    <li>If affiliate links are added, the pages that have them will say so at the top, and each one will be labelled and marked for search engines.</li>
+    <li>Commission will never decide a ranking.<!--endif--> Guides include free options and products with no affiliate program when they are the better fit.</li>
     <li>No brand has paid to be included, reviewed or ranked. If that ever changes, the page will say "sponsored" at the top.</li>
     <li>Free products sent by brands, if any, will be disclosed on the page that mentions them.</li>
     <li>I do not post fake reviews or made-up testimonials, and I do not claim hands-on experience I do not have.</li>
   </ul>
-  <h2>Programs this site may belong to</h2>
-  <p>Depending on approval, this site may earn from the affiliate programs of retailers and brands it covers (for example Babylist, Target, Aeroflow Breastpumps, Nanit, Owlet, Kindred Bravely, Frida and others), directly or through networks such as Impact, Awin, CJ and Rakuten.</p>
-  <p>Little Nest Notes is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn fees by linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>
+  <h2><!--if site-affiliate-->Programs with links on this site<!--else-->Programs<!--endif--></h2>
+  <p><!--if site-affiliate-->Links on this site currently earn from: {{ACTIVE_PROGRAMS}}.<!--else-->None so far. This site plans to apply to the affiliate programs of some retailers and brands it covers. Any program with a live link here will be named in this section.<!--endif--></p>
+  <!--if site-amazon--><p>Little Nest Notes is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn fees by linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p><!--endif-->
   <p class="small">This disclosure follows the US FTC Endorsement Guides (16 CFR Part 255). Questions: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
 </section>
 </main>
@@ -62,7 +64,7 @@
     <nav aria-label="Footer">
       <a href="../">Home</a><a href="../about/">About</a><a href="../disclosure/">Affiliate disclosure</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a><a href="../links/">Links</a>
     </nav>
-    <p>Little Nest Notes earns commissions from some links. Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
+    <p><!--if site-affiliate-->Little Nest Notes earns commissions from some links.<!--else-->Links on this site are ordinary links: Little Nest Notes earns nothing from them today.<!--endif--> Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
   </div>
 </footer>
 </body>

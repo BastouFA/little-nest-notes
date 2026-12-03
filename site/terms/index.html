@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of Use | Little Nest Notes</title>
-<meta name="description" content="The rules for using Little Nest Notes: product information only (not medical advice), how affiliate links and prices work, and what you can reuse.">
+<meta name="description" content="The rules for using Little Nest Notes: product information only (not medical advice), how links and prices work, and what you can reuse.">
 <link rel="canonical" href="{{SITE_URL}}/terms/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Little Nest Notes">
 <meta property="og:title" content="Terms of Use | Little Nest Notes">
-<meta property="og:description" content="The rules for using Little Nest Notes: product information only (not medical advice), how affiliate links and prices work, and what you can reuse.">
+<meta property="og:description" content="The rules for using Little Nest Notes: product information only (not medical advice), how links and prices work, and what you can reuse.">
 <meta property="og:url" content="{{SITE_URL}}/terms/">
 <meta property="og:image" content="{{SITE_URL}}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -41,14 +41,14 @@
 <main id="main">
 <section class="wrap-narrow article">
   <h1>Terms of use</h1>
-  <p class="meta">Last updated November 22, 2026</p>
+  <p class="meta">Last updated December 3, 2026</p>
   <p class="lede">Little Nest Notes is run by {{OWNER_LEGAL_NAME}} (publishing as {{AUTHOR_NAME}}). By using this site you agree to these terms. They are short, and written to be read.</p>
 
   <h2>1. Product information, not medical advice</h2>
   <p>The guides compare baby and postpartum products using manufacturer information, public recall databases and parent reports. They are general information only. They are not medical, lactation, nursing or safety advice, and they do not replace your doctor, midwife, pediatrician or an IBCLC lactation consultant. Breast pumps and some other products are regulated medical devices: follow the manufacturer's instructions and your provider's advice. <strong>In an emergency, call 911</strong> (or your local emergency number).</p>
 
-  <h2>2. Affiliate links</h2>
-  <p>Some links are affiliate links: if you buy through them, Little Nest Notes may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Commissions never decide which products are recommended. Details are in the <a href="../disclosure/">affiliate disclosure</a>.</p>
+  <h2>2. <!--if site-affiliate-->Affiliate links<!--else-->Product links<!--endif--></h2>
+  <p><!--if site-affiliate-->Some links are affiliate links: if you buy through them, Little Nest Notes may earn a commission at no extra cost to you.<!--if site-amazon--> As an Amazon Associate I earn from qualifying purchases.<!--endif--><!--else-->The product links are ordinary links, and Little Nest Notes earns nothing from them today. It plans to join affiliate programs, and links that pay will be labelled.<!--endif--> Commissions never decide which products are recommended. Details are in the <a href="../disclosure/">affiliate disclosure</a>.</p>
 
   <h2>3. Prices, availability and purchases</h2>
   <p>Prices, sale dates, specs and stock change often, and the guides show typical ranges checked on the date given on each page. Always confirm the current price and details on the retailer's site. Little Nest Notes does not sell anything: when you buy, your contract is with the retailer, and its terms, shipping, warranty and return policies apply. I am not responsible for retailers' products, orders or customer service.</p>
@@ -80,7 +80,7 @@
     <nav aria-label="Footer">
       <a href="../">Home</a><a href="../about/">About</a><a href="../disclosure/">Affiliate disclosure</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a><a href="../links/">Links</a>
     </nav>
-    <p>Little Nest Notes earns commissions from some links. Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
+    <p><!--if site-affiliate-->Little Nest Notes earns commissions from some links.<!--else-->Links on this site are ordinary links: Little Nest Notes earns nothing from them today.<!--endif--> Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
   </div>
 </footer>
 </body>

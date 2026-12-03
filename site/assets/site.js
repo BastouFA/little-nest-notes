@@ -33,7 +33,7 @@
     box.innerHTML =
       '<p><strong>No tracking cookies here.</strong> This site sets no cookies of its own' +
       (hasAnalytics ? " and counts visits with cookieless, anonymous analytics (Plausible)" : "") +
-      ". Shops you reach through affiliate links may set their own cookies on their sites. " +
+      ". Shops you visit from here may set their own cookies on their sites. " +
       '<a href="' + privacyHref() + '">Privacy policy</a></p>' +
       '<div class="privacy-actions">' +
       '<button type="button" class="btn" data-choice="ok">OK</button>' +

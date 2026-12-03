@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Little Nest Notes</title>
-<meta name="description" content="Who writes Little Nest Notes, how the baby and postpartum product guides are researched, and how the site makes money.">
+<meta name="description" content="Who writes Little Nest Notes, how the baby and postpartum product guides are researched, and <!--if site-affiliate-->how the site makes money<!--else-->how the site plans to make money<!--endif-->.">
 <link rel="canonical" href="{{SITE_URL}}/about/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Little Nest Notes">
 <meta property="og:title" content="About Little Nest Notes">
-<meta property="og:description" content="Who writes Little Nest Notes, how the baby and postpartum product guides are researched, and how the site makes money.">
+<meta property="og:description" content="Who writes Little Nest Notes, how the baby and postpartum product guides are researched, and <!--if site-affiliate-->how the site makes money<!--else-->how the site plans to make money<!--endif-->.">
 <meta property="og:url" content="{{SITE_URL}}/about/">
 <meta property="og:image" content="{{SITE_URL}}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -53,8 +53,8 @@
   </ul>
   <h2>What this site is not</h2>
   <p>I am not a doctor, nurse or lactation consultant, and nothing here is medical advice. For feeding, recovery, sleep or your baby's health, talk to your doctor, midwife, pediatrician or an IBCLC.</p>
-  <h2>How the site makes money</h2>
-  <p>Some links are affiliate links. If you buy through them I may earn a commission at no extra cost to you. Brands cannot pay to be included or to rank higher. <a href="../disclosure/">Full disclosure</a>. Spotted a mistake? <a href="mailto:{{CONTACT_EMAIL}}">Email me</a>.</p>
+  <h2><!--if site-affiliate-->How the site makes money<!--else-->How the site plans to make money<!--endif--></h2>
+  <p><!--if site-affiliate-->Some links are affiliate links. If you buy through them I may earn a commission at no extra cost to you.<!--else-->Right now the product links are ordinary links and earn nothing. The plan is to join affiliate programs, which pay a commission when someone buys through a link, and to label those links.<!--endif--> Brands cannot pay to be included or to rank higher. <a href="../disclosure/">Full disclosure</a>. Spotted a mistake? <a href="mailto:{{CONTACT_EMAIL}}">Email me</a>.</p>
 </section>
 </main>
 <footer class="site-footer">
@@ -62,7 +62,7 @@
     <nav aria-label="Footer">
       <a href="../">Home</a><a href="../about/">About</a><a href="../disclosure/">Affiliate disclosure</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a><a href="../links/">Links</a>
     </nav>
-    <p>Little Nest Notes earns commissions from some links. Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
+    <p><!--if site-affiliate-->Little Nest Notes earns commissions from some links.<!--else-->Links on this site are ordinary links: Little Nest Notes earns nothing from them today.<!--endif--> Product information only, not medical advice. Prices change often: confirm on the retailer's site before you buy. &copy; 2026 {{AUTHOR_NAME}}.</p>
   </div>
 </footer>
 </body>
